@@ -10,6 +10,7 @@
 ## Blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Cleaning Storyblok richtext in RSC](https://novicist.com/writing/cleaning-storyblok-richtext-in-rsc)
 - [How to build an RSS feed in Next.js 14](https://novicist.com/writing/how-to-build-an-rss-feed-in-nextjs-14)
 - [New beginnings](https://novicist.com/writing/new-beginnings)
 - [All you need to know about handling typography on the web](https://novicist.com/writing/all-you-need-to-know-about-handling-typography-on-the-web)
